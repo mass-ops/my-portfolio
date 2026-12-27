@@ -6,11 +6,11 @@ fn main(){
     leptos::mount::mount_to_body(APP);
 }
 static ITEMS:&[(&'static str,&'static str)]=&[
-    ("/assets/Coding.png","coding"),
-    ("/assets/python.svg","python"),
-    ("/assets/rust.svg","rust"),
-    ("/assets/nvidia.svg","nvidia"),
-    ("/assets/html5.svg","html")
+    ("assets/Coding.png","coding"),
+    ("assets/python.svg","python"),
+    ("assets/rust.svg","rust"),
+    ("assets/nvidia.svg","nvidia"),
+    ("assets/html5.svg","html")
 
 
 ];
