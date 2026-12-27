@@ -63,7 +63,7 @@ fn INFINTE_SCROLL()->impl IntoView{
                     <div class="slide">
                     {ITEMS.iter().map(|(icon,label)|{
                         view! {
-                            <div><img src=*icon alt=*label></div>
+                            <div><img src=*icon alt=*label/></div>
                         }
                     })
                 .collect_view()}
@@ -130,7 +130,7 @@ fn MainSec() -> impl IntoView {
     view! {
         <section class="mainsec">
             <div class="me">
-                <img src="/assets/62c53485-9884-4b28-a67c-f841d933ac0a.jfif" alt="My portrait">
+                <img src="/assets/62c53485-9884-4b28-a67c-f841d933ac0a.jfif" alt="My portrait"/>
             </div>
             <div class="about">
                 <h1>"Who am I?"</h1>
